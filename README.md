@@ -1,4 +1,4 @@
-# ClassLogBot
+# class-log-bot
 
 This was never really intended to be an open-source project.  
 But I don’t see any point in keeping the source code private — there’s nothing here worth hiding.  
