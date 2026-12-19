@@ -39,3 +39,7 @@ The project builds two images from one repo, sharing the database and `common/`:
 | `WEB_PORT` | Port of the web server | `8080` |
 
 Set the bot's menu button in BotFather (Bot Settings → Menu Button) to the app's https address. That opens the app, and the web server reads the same address for the buttons in its messages.
+
+## License
+
+AGPL-3.0, see [LICENSE](LICENSE).
